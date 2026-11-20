@@ -1,0 +1,20 @@
+.pb-pdf { height: 100%; display: flex; flex-direction: column; }
+.pb-pdf-page { flex: 1; min-height: 0; overflow: hidden; background: #fff; border-radius: var(--pb-r-md) var(--pb-r-md) 0 0; }
+.pb-pdf-canvas canvas { display: block; }
+.pb-pdf-foot { display: flex; align-items: center; gap: 6px; padding: 4px 6px 4px 10px; border-top: 1px solid var(--pb-border); font-size: 12px; color: var(--pb-textDim); }
+.pb-pdf-foot .name { flex: 1; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.pb-pdf-foot .nav { display: flex; align-items: center; gap: 2px; }
+.pb-pdfed { display: grid; grid-template-columns: 160px 1fr; height: 100%; outline: none; }
+.pb-pdfed-thumbs { overflow: auto; padding: 10px; display: grid; gap: 10px; align-content: start; background: var(--pb-panel); border-right: 1px solid var(--pb-border); }
+.pb-pdfed-thumb, .pb-pdf-thumb { border: 2px solid transparent; background: none; padding: 0; display: grid; justify-items: center; gap: 2px; color: var(--pb-textDim); font-size: 12px; }
+.pb-pdf-thumb.on { border-color: var(--pb-accent); color: var(--pb-text); }
+.pb-pdfed-main { display: flex; flex-direction: column; min-width: 0; min-height: 0; }
+.pb-pdfed-bar { display: flex; align-items: center; gap: 6px; padding: 6px 10px; border-bottom: 1px solid var(--pb-border); background: var(--pb-panel); flex-wrap: wrap; }
+.pb-pdfed-bar .pg { font-family: var(--pb-font-cond); font-weight: 600; min-width: 54px; text-align: center; }
+.pb-pdfed-bar .sep { width: 1px; height: 20px; background: var(--pb-border); }
+.pb-pdfed-bar .grow { flex: 1; }
+.pb-pdfed-hits { display: flex; flex-direction: column; max-height: 160px; overflow: auto; padding: 6px 10px; gap: 2px; border-bottom: 1px solid var(--pb-border); font-size: 13px; color: var(--pb-textDim); }
+.pb-pdfed-hits button { text-align: left; border: 0; background: none; padding: 4px 6px; border-radius: var(--pb-r-sm); color: var(--pb-text); }
+.pb-pdfed-hits button:hover { background: var(--pb-panel2); }
+.pb-pdfed-page { flex: 1; overflow: auto; display: flex; justify-content: center; padding: 24px; background: var(--pb-canvas); }
+.pb-pdfed-page .pb-pdf-canvas { box-shadow: var(--pb-shadow); height: fit-content; }

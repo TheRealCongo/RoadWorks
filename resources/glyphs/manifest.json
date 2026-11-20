@@ -1,0 +1,245 @@
+{
+  "version": 1,
+  "glyphs": [
+    {
+      "name": "Task",
+      "set": "tabler",
+      "icon": "checkbox"
+    },
+    {
+      "name": "Bug",
+      "set": "tabler",
+      "icon": "bug"
+    },
+    {
+      "name": "Milestone",
+      "set": "tabler",
+      "icon": "flag-2"
+    },
+    {
+      "name": "Release",
+      "set": "tabler",
+      "icon": "rocket"
+    },
+    {
+      "name": "Idea",
+      "set": "tabler",
+      "icon": "bulb"
+    },
+    {
+      "name": "Warning",
+      "set": "tabler",
+      "icon": "alert-triangle"
+    },
+    {
+      "name": "Blocked",
+      "set": "tabler",
+      "icon": "ban"
+    },
+    {
+      "name": "Done",
+      "set": "tabler",
+      "icon": "circle-check"
+    },
+    {
+      "name": "Mod",
+      "set": "tabler",
+      "icon": "puzzle"
+    },
+    {
+      "name": "Server",
+      "set": "tabler",
+      "icon": "server"
+    },
+    {
+      "name": "Script",
+      "set": "tabler",
+      "icon": "code"
+    },
+    {
+      "name": "Asset",
+      "set": "tabler",
+      "icon": "box"
+    },
+    {
+      "name": "Build",
+      "set": "tabler",
+      "icon": "hammer"
+    },
+    {
+      "name": "Test",
+      "set": "tabler",
+      "icon": "flask"
+    },
+    {
+      "name": "Deploy",
+      "set": "tabler",
+      "icon": "cloud-upload"
+    },
+    {
+      "name": "Database",
+      "set": "tabler",
+      "icon": "database"
+    },
+    {
+      "name": "Objective",
+      "set": "game-icons",
+      "icon": "bullseye"
+    },
+    {
+      "name": "Waypoint",
+      "set": "tabler",
+      "icon": "map-pin"
+    },
+    {
+      "name": "Rally point",
+      "set": "game-icons",
+      "icon": "flying-flag"
+    },
+    {
+      "name": "Vehicle",
+      "set": "game-icons",
+      "icon": "jeep"
+    },
+    {
+      "name": "Aircraft",
+      "set": "game-icons",
+      "icon": "jet-fighter"
+    },
+    {
+      "name": "Helicopter",
+      "set": "game-icons",
+      "icon": "helicopter"
+    },
+    {
+      "name": "Boat",
+      "set": "game-icons",
+      "icon": "sailboat"
+    },
+    {
+      "name": "Medic",
+      "set": "game-icons",
+      "icon": "medical-pack"
+    },
+    {
+      "name": "Comms",
+      "set": "game-icons",
+      "icon": "radio-tower"
+    },
+    {
+      "name": "Supply",
+      "set": "game-icons",
+      "icon": "wooden-crate"
+    },
+    {
+      "name": "Ammo",
+      "set": "game-icons",
+      "icon": "ammo-box"
+    },
+    {
+      "name": "Fuel",
+      "set": "game-icons",
+      "icon": "fuel-tank"
+    },
+    {
+      "name": "Engineer",
+      "set": "game-icons",
+      "icon": "spanner"
+    },
+    {
+      "name": "Recon",
+      "set": "game-icons",
+      "icon": "binoculars"
+    },
+    {
+      "name": "Sniper",
+      "set": "game-icons",
+      "icon": "crosshair"
+    },
+    {
+      "name": "Infantry",
+      "set": "game-icons",
+      "icon": "rifle"
+    },
+    {
+      "name": "Armor",
+      "set": "game-icons",
+      "icon": "battle-tank"
+    },
+    {
+      "name": "Artillery",
+      "set": "game-icons",
+      "icon": "cannon"
+    },
+    {
+      "name": "HQ",
+      "set": "game-icons",
+      "icon": "castle"
+    },
+    {
+      "name": "Camp",
+      "set": "game-icons",
+      "icon": "camping-tent"
+    },
+    {
+      "name": "Bridge",
+      "set": "game-icons",
+      "icon": "stone-bridge"
+    },
+    {
+      "name": "Flag",
+      "set": "tabler",
+      "icon": "flag"
+    },
+    {
+      "name": "Map",
+      "set": "tabler",
+      "icon": "map"
+    },
+    {
+      "name": "Compass",
+      "set": "tabler",
+      "icon": "compass"
+    },
+    {
+      "name": "Clock",
+      "set": "tabler",
+      "icon": "clock"
+    },
+    {
+      "name": "Calendar",
+      "set": "tabler",
+      "icon": "calendar"
+    },
+    {
+      "name": "Note",
+      "set": "tabler",
+      "icon": "note"
+    },
+    {
+      "name": "Chat",
+      "set": "tabler",
+      "icon": "message"
+    },
+    {
+      "name": "Person",
+      "set": "tabler",
+      "icon": "user"
+    },
+    {
+      "name": "Team",
+      "set": "tabler",
+      "icon": "users"
+    },
+    {
+      "name": "Star",
+      "set": "tabler",
+      "icon": "star"
+    },
+    {
+      "name": "Heart",
+      "set": "tabler",
+      "icon": "heart"
+    }
+  ]
+}

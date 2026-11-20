@@ -1,0 +1,60 @@
+appId: io.github.therealcongo.roadworks
+productName: RoadWorks
+executableName: RoadWorks
+copyright: Copyright 2026 TheRealCongo
+directories:
+  output: dist
+  buildResources: build
+files:
+  - out/**/*
+  - package.json
+extraResources:
+  # The licences of the npm packages inside the app (scripts/third-party-notices.mjs, run by the build).
+  - from: out/THIRD-PARTY-NOTICES.txt
+    to: THIRD-PARTY-NOTICES.txt
+  - from: resources/templates
+    to: templates
+  - from: resources/icon.png
+    to: icon.png
+  - from: resources/icons
+    to: icons
+  - from: resources/mcp
+    to: mcp
+  - from: resources/glyphs
+    to: glyphs
+  # What's new: the newest section shows the first time RoadWorks opens after an update.
+  - from: CHANGELOG.md
+    to: CHANGELOG.md
+  # The welcome tour: shown instead on the very first open.
+  - from: WELCOME.md
+    to: WELCOME.md
+  - from: LICENSE
+    to: LICENSE
+asar: true
+# New board packages are .roadworks; .planboard is the older extension of the same format and still opens.
+fileAssociations:
+  - ext: roadworks
+    name: RoadWorks package
+    description: RoadWorks board package
+    role: Editor
+  - ext: planboard
+    name: RoadWorks package (older extension)
+    description: RoadWorks board package
+    role: Editor
+win:
+  icon: build/icon.ico
+  target:
+    - nsis
+    - zip
+  artifactName: RoadWorks-${version}-win.${ext}
+nsis:
+  oneClick: false
+  perMachine: false
+  allowToChangeInstallationDirectory: true
+  createDesktopShortcut: true
+  createStartMenuShortcut: true
+  artifactName: RoadWorks-Setup-${version}.${ext}
+linux:
+  target: dir
+  icon: build/icon.png
+npmRebuild: false

@@ -1,0 +1,9 @@
+node_modules
+out/
+dist/
+resources/icons/
+resources/mcp/
+test-results/
+playwright-report/
+*.log
+.vite/

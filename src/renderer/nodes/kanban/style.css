@@ -1,0 +1,33 @@
+.pb-kanban { height: 100%; display: flex; flex-direction: column; }
+.pb-kanban-head { display: flex; align-items: center; gap: 8px; padding: 8px 12px 4px; }
+.pb-kanban-title { flex: 1; min-width: 0; border: 0 !important; background: transparent !important; padding: 2px 0 !important; font-family: var(--pb-font-cond); font-weight: 700; font-size: 17px; }
+.pb-kanban-count { font-family: var(--pb-font-cond); font-weight: 600; color: var(--pb-textDim); font-size: 13px; white-space: nowrap; }
+.pb-kanban-scroll { flex: 1; min-height: 0; display: flex; gap: 10px; align-items: stretch; overflow-x: auto; overflow-y: hidden; padding: 2px 12px 12px; }
+.pb-kanban-col { flex: 0 0 240px; min-height: 0; display: flex; flex-direction: column; background: var(--pb-canvas); border-radius: var(--pb-r-md); }
+.pb-kanban-col-head { display: flex; align-items: center; gap: 4px; padding: 6px 4px 6px 8px; }
+.pb-kanban-col-title { flex: 1; min-width: 0; border: 0 !important; background: transparent !important; padding: 2px 0 !important; font-family: var(--pb-font-cond); font-weight: 600; font-size: 14px; }
+.pb-kanban-col.done .pb-kanban-col-title { color: var(--pb-ok); }
+.pb-kanban-col-count { font-size: 12px; color: var(--pb-textDim); }
+.pb-kanban-col-menu { width: 24px; height: 24px; }
+.pb-kanban-cards { flex: 1; min-height: 0; overflow-y: auto; overflow-x: hidden; padding: 2px 6px 4px; display: flex; flex-direction: column; gap: 5px; }
+.pb-kanban-card { display: flex; align-items: flex-start; gap: 6px; padding: 7px 8px; background: var(--pb-node); border: 1px solid var(--pb-nodeBorder); border-radius: var(--pb-r-sm); }
+.pb-kanban-card:hover { border-color: color-mix(in srgb, var(--pb-text) 22%, var(--pb-nodeBorder)); }
+.pb-kanban-grip { color: var(--pb-textDim); opacity: 0; cursor: grab; padding-top: 4px; flex: none; }
+.pb-kanban-card:hover .pb-kanban-grip { opacity: 0.55; }
+.pb-kanban-card-main { flex: 1; min-width: 0; }
+.pb-kanban-card-text { width: 100%; border: 0 !important; background: transparent !important; padding: 0 !important; border-radius: 0 !important; font-size: 13px; }
+.pb-kanban-card.done .pb-kanban-card-text { text-decoration: line-through; color: var(--pb-textDim); }
+.pb-kanban-more { opacity: 0; width: 22px; height: 22px; flex: none; }
+.pb-kanban-card:hover .pb-kanban-more { opacity: 1; }
+.pb-kanban-add { display: flex; align-items: center; gap: 6px; padding: 2px 8px 8px; color: var(--pb-textDim); }
+.pb-kanban-add input { flex: 1; border: 0; background: transparent; padding: 3px 0; font-size: 13px; }
+.pb-kanban-drop { height: 2px; margin: -1px 0; background: var(--pb-accent); border-radius: 1px; flex: none; }
+.pb-kanban-add-col { flex: 0 0 auto; align-self: flex-start; display: inline-flex; align-items: center; gap: 6px; height: 32px; padding: 0 12px; border: 1px dashed var(--pb-border); border-radius: var(--pb-r-md); background: transparent; color: var(--pb-textDim); font-size: 13px; white-space: nowrap; }
+.pb-kanban-add-col:hover { color: var(--pb-text); border-color: color-mix(in srgb, var(--pb-text) 30%, var(--pb-border)); }
+.pb-kanban-menu { position: fixed; z-index: 1000; min-width: 190px; padding: 5px; background: var(--pb-panel); border: 1px solid var(--pb-border); border-radius: var(--pb-r-md); box-shadow: var(--pb-shadow-pop); }
+.pb-kanban-menu button { display: flex; align-items: center; gap: 8px; width: 100%; height: 30px; padding: 0 8px; border: 0; border-radius: var(--pb-r-sm); background: none; text-align: left; color: var(--pb-text); font-size: 13px; }
+.pb-kanban-menu button:hover:not(:disabled) { background: var(--pb-panel2); }
+.pb-kanban-menu button.danger { color: var(--pb-danger); }
+.pb-kanban-menu button svg { flex: none; color: var(--pb-textDim); }
+.pb-kanban-menu button.danger svg { color: var(--pb-danger); }
+.pb-kanban-menu button.on svg { color: var(--pb-ok); }
