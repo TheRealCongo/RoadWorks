@@ -1,5 +1,5 @@
 /**
- * Pages and panes, as in CutWorks and VoxWorks: page tabs in the top bar, each page's panes shown and hidden
+ * Pages and panes, as in ClipWorks and VoxWorks: page tabs in the top bar, each page's panes shown and hidden
  * from the toolbar. A page is a view of the workspace store (Overview and Roadmap are both the roadmap view: the
  * Overview tab or a project), so palette commands, links and back/forward that change the view change the page too.
  */

@@ -1,4 +1,4 @@
-/** Line icons for the console bars, in CutWorks' style: 24-unit grid, 2px round strokes, drawn in currentColor. */
+/** Line icons for the console bars, in ClipWorks' style: 24-unit grid, 2px round strokes, drawn in currentColor. */
 const PATHS = {
   overview: <><rect x="3" y="3" width="18" height="18" rx="2" /><path d="M7 16v-3M12 16V8M17 16v-5" /></>,
   boards: <><rect x="3" y="3" width="7" height="7" rx="1" /><rect x="14" y="3" width="7" height="7" rx="1" /><rect x="3" y="14" width="7" height="7" rx="1" /><rect x="14" y="14" width="7" height="7" rx="1" /></>,

@@ -110,7 +110,7 @@ const hexOf = (c: RGB): string => '#' + c.map((x) => Math.round(Math.min(255, Ma
 const mix = (a: RGB, b: RGB, t: number): RGB => a.map((x, i) => x + (b[i] - x) * t) as RGB
 
 /**
- * The console stylesheet's variables (CutWorks' names: --bg, --surface, --accent-rgb, ...) from a RoadWorks theme,
+ * The console stylesheet's variables (ClipWorks' names: --bg, --surface, --accent-rgb, ...) from a RoadWorks theme,
  * so the bars, panes and buttons follow whichever theme is picked.
  */
 export function consoleVars(t: ThemeDef): Record<string, string> {
