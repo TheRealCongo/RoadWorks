@@ -53,9 +53,9 @@ jobs:
           $text = Get-Content CHANGELOG.md -Raw
           $m = [regex]::Match($text, "(?ms)^## $([regex]::Escape($version))\b[^\n]*\n(.*?)(?=^## |\z)")
           if (-not $m.Success -or -not $m.Groups[1].Value.Trim()) { throw "CHANGELOG.md has no '## $version' section." }
-          New-Item -ItemType Directory -Force out | Out-Null
+          New-Item -ItemType Directory -Force release | Out-Null
           $notes = $m.Groups[1].Value.Trim() + "`n`n" + 'Download RoadWorks.zip, unzip it and run RoadWorks\RoadWorks.exe (or install it with BaseWorks). RoadWorks.zip.sha256 holds the SHA-256 of the zip. The build is not code-signed, so Windows SmartScreen may warn: choose More info, then Run anyway.'
-          $notes | Set-Content -Encoding utf8 out/release-notes.md
+          $notes | Set-Content -Encoding utf8 release/release-notes.md
           "version=$version" >> $env:GITHUB_OUTPUT
           "RoadWorks $version"
 
@@ -79,13 +79,13 @@ jobs:
         # RoadWorks.zip.sha256 is the zip's SHA-256 in lowercase hex, two spaces and the file name (sha256sum format).
         run: |
           if (-not (Test-Path dist/win-unpacked/RoadWorks.exe)) { throw "RoadWorks.exe missing from the build" }
-          Copy-Item dist/win-unpacked out/RoadWorks -Recurse
-          Remove-Item out/RoadWorks/RoadWorks.settings.json -ErrorAction SilentlyContinue
+          Copy-Item dist/win-unpacked release/RoadWorks -Recurse
+          Remove-Item release/RoadWorks/RoadWorks.settings.json -ErrorAction SilentlyContinue
           Add-Type -AssemblyName System.IO.Compression.FileSystem
-          [System.IO.Compression.ZipFile]::CreateFromDirectory((Resolve-Path out/RoadWorks), "$PWD/out/RoadWorks.zip", [System.IO.Compression.CompressionLevel]::Optimal, $true)
-          $sha = (Get-FileHash out/RoadWorks.zip -Algorithm SHA256).Hash.ToLowerInvariant()
-          [System.IO.File]::WriteAllText("$PWD/out/RoadWorks.zip.sha256", "$sha  RoadWorks.zip`n")
-          Get-Item out/RoadWorks.zip, out/RoadWorks.zip.sha256 | Select-Object Name, Length
+          [System.IO.Compression.ZipFile]::CreateFromDirectory((Resolve-Path release/RoadWorks), "$PWD/release/RoadWorks.zip", [System.IO.Compression.CompressionLevel]::Optimal, $true)
+          $sha = (Get-FileHash release/RoadWorks.zip -Algorithm SHA256).Hash.ToLowerInvariant()
+          [System.IO.File]::WriteAllText("$PWD/release/RoadWorks.zip.sha256", "$sha  RoadWorks.zip`n")
+          Get-Item release/RoadWorks.zip, release/RoadWorks.zip.sha256 | Select-Object Name, Length
           "sha256 $sha"
 
       - name: GitHub release
@@ -97,11 +97,11 @@ jobs:
         run: |
           gh release view $env:TAG *> $null
           if ($LASTEXITCODE -eq 0) {
-            gh release upload $env:TAG out/RoadWorks.zip out/RoadWorks.zip.sha256 --clobber
+            gh release upload $env:TAG release/RoadWorks.zip release/RoadWorks.zip.sha256 --clobber
             if ($LASTEXITCODE) { exit $LASTEXITCODE }
             "Replaced RoadWorks.zip and RoadWorks.zip.sha256 on the existing $env:TAG release."
           } else {
-            gh release create $env:TAG out/RoadWorks.zip out/RoadWorks.zip.sha256 --title "RoadWorks $env:VERSION" --notes-file out/release-notes.md --verify-tag
+            gh release create $env:TAG release/RoadWorks.zip release/RoadWorks.zip.sha256 --title "RoadWorks $env:VERSION" --notes-file release/release-notes.md --verify-tag
             if ($LASTEXITCODE) { exit $LASTEXITCODE }
           }
 
